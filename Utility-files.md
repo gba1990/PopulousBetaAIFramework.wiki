@@ -1,4 +1,4 @@
-# Inroduction
+# Introduction
 These files contain useful functions which can be used in any of your scripts. The files under the [util](https://github.com/gba1990/PopulousBetaAIFramework/tree/master/util) folder are the following files:
 
 * Commands.lua
@@ -35,8 +35,39 @@ The methods also allow for unsusbcribing your functions, so, you may subscribe t
 ## FrameworkMath.lua
 Dependencies: Utils.lua
 
+Contains miscelaneous mathematical related functions, eg: calculateSpellRangeFromPosition, isWaterBetweenPoints, furthestInlandPointTowardsAngle.
+
 ## Functional.lua
+Dependencies: none
+
+Source: https://github.com/jhoonb/functional-lua
+
+	Functional.lua is a module written in Lua which
+	implements some functional programming features
+	such as map, filter, reduce, any, all
+	(of Haskell and Python) with feature range and
+	rangerandom (inspired by Python) to generate lists
+	(without support list comprehensions), and replicate 
+	to repeat elements of lists (itertools repeat the Python).
+
 ## IngameLogger.lua
+Dependencies: Utils.lua, EventManager.lua
+
+Displays messages onto the screen as a log. Can also be used to mark with an effect a point in the map or a circle in order to see areas/ranges of stuff.
+
 ## UtilPThings.lua
+Dependencies: FrameworkMath.lua
+
+Copy-pasted from War of the Gods.
+
+Provides the 'PThing' table which enables/disables spells and buildings for players as well as give/remove single shot spells.
+
 ## UtilRefs.lua
+Dependencies: none
+
+Copy-pasted from War of the Gods.
+
 ## Utils.lua
+Dependencies: none
+
+Many functions, eg: create_Coord2D(x, y), randomItemFromTable, shuffle(table), markBuildingToDismantle, placePlan(coordinates, bldg_model, owner, orientation), isPersonDismantlingBuilding(personThing, buildingThing)...
